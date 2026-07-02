@@ -1,0 +1,987 @@
+<!DOCTYPE html>
+<html lang="vi" style="">
+
+<head>
+        <meta charset="utf-8">
+        <meta content="width=device-width, initial-scale=1.0" name="viewport">
+        <title>Bảo hiểm việc làm Smart Work Safe | An Tâm Sự Nghiệp</title>
+        <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+        <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+                rel="stylesheet">
+        <link href="https://fonts.googleapis.com" rel="preconnect">
+        <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;family=Montserrat:wght@600;700&amp;display=swap"
+                rel="stylesheet">
+        <script id="tailwind-config">
+                tailwind.config = {
+                        darkMode: "class",
+                        theme: {
+                                extend: {
+                                        "colors": {
+                                                "on-secondary": "#ffffff",
+                                                "tertiary-container": "#022c22",
+                                                "surface-container-high": "#e2e8f0",
+                                                "surface-container-low": "#f1f5f9",
+                                                "on-secondary-fixed-variant": "#1d4ed8",
+                                                "on-surface-variant": "#475569",
+                                                "tertiary-fixed-dim": "#6ee7b7",
+                                                "surface-container-highest": "#cbd5e1",
+                                                "on-primary-fixed": "#f8fafc",
+                                                "error": "#dc2626",
+                                                "on-secondary-fixed": "#1e3a8a",
+                                                "on-primary-container": "#94a3b8",
+                                                "on-background": "#0f172a",
+                                                "tertiary": "#064e3b",
+                                                "surface-variant": "#e2e8f0",
+                                                "secondary-container": "#2563eb",
+                                                "primary-container": "#0b192c",
+                                                "on-primary-fixed-variant": "#cbd5e1",
+                                                "primary": "#0b192c",
+                                                "outline": "#94a3b8",
+                                                "on-surface": "#0f172a",
+                                                "on-error": "#ffffff",
+                                                "secondary-fixed": "#dbeafe",
+                                                "on-tertiary-fixed-variant": "#047857",
+                                                "on-tertiary-fixed": "#065f46",
+                                                "surface-tint": "#3b82f6",
+                                                "on-tertiary": "#ffffff",
+                                                "inverse-surface": "#1e293b",
+                                                "secondary-fixed-dim": "#93c5fd",
+                                                "on-secondary-container": "#ffffff",
+                                                "inverse-on-surface": "#f8fafc",
+                                                "secondary": "#1d4ed8",
+                                                "primary-fixed": "#e2e8f0",
+                                                "outline-variant": "#e2e8f0",
+                                                "error-container": "#fee2e2",
+                                                "on-tertiary-container": "#10b981",
+                                                "surface": "#ffffff",
+                                                "on-error-container": "#7f1d1d",
+                                                "tertiary-fixed": "#a7f3d0",
+                                                "surface-dim": "#e2e8f0",
+                                                "surface-bright": "#ffffff",
+                                                "on-primary": "#ffffff",
+                                                "background": "#f8fafc",
+                                                "surface-container-lowest": "#ffffff",
+                                                "inverse-primary": "#93c5fd",
+                                                "surface-container": "#f1f5f9",
+                                                "primary-fixed-dim": "#93c5fd"
+                                        },
+                                        "borderRadius": {
+                                                "DEFAULT": "0.25rem",
+                                                "lg": "0.5rem",
+                                                "xl": "0.75rem",
+                                                "full": "9999px"
+                                        },
+                                        "spacing": {
+                                                "margin-mobile": "16px",
+                                                "container-max": "1280px",
+                                                "stack-lg": "32px",
+                                                "section-padding": "120px",
+                                                "gutter": "24px",
+                                                "stack-sm": "8px",
+                                                "stack-md": "16px"
+                                        },
+                                        "fontFamily": {
+                                                "headline-lg-mobile": [
+                                                        "Montserrat"
+                                                ],
+                                                "display": [
+                                                        "Montserrat"
+                                                ],
+                                                "label-md": [
+                                                        "Inter"
+                                                ],
+                                                "headline-md": [
+                                                        "Montserrat"
+                                                ],
+                                                "headline-lg": [
+                                                        "Montserrat"
+                                                ],
+                                                "body-md": [
+                                                        "Inter"
+                                                ],
+                                                "body-lg": [
+                                                        "Inter"
+                                                ]
+                                        },
+                                        "fontSize": {
+                                                "headline-lg-mobile": [
+                                                        "32px",
+                                                        {
+                                                                "lineHeight": "40px",
+                                                                "fontWeight": "700"
+                                                        }
+                                                ],
+                                                "display": [
+                                                        "64px",
+                                                        {
+                                                                "lineHeight": "72px",
+                                                                "letterSpacing": "-0.02em",
+                                                                "fontWeight": "700"
+                                                        }
+                                                ],
+                                                "label-md": [
+                                                        "14px",
+                                                        {
+                                                                "lineHeight": "20px",
+                                                                "letterSpacing": "0.05em",
+                                                                "fontWeight": "600"
+                                                        }
+                                                ],
+                                                "headline-md": [
+                                                        "24px",
+                                                        {
+                                                                "lineHeight": "32px",
+                                                                "fontWeight": "600"
+                                                        }
+                                                ],
+                                                "headline-lg": [
+                                                        "40px",
+                                                        {
+                                                                "lineHeight": "48px",
+                                                                "letterSpacing": "-0.01em",
+                                                                "fontWeight": "700"
+                                                        }
+                                                ],
+                                                "body-md": [
+                                                        "16px",
+                                                        {
+                                                                "lineHeight": "24px",
+                                                                "fontWeight": "400"
+                                                        }
+                                                ],
+                                                "body-lg": [
+                                                        "18px",
+                                                        {
+                                                                "lineHeight": "28px",
+                                                                "fontWeight": "400"
+                                                        }
+                                                ]
+                                        }
+                                },
+                        },
+                }
+        </script>
+        <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="bg-background text-on-background font-body-md antialiased overflow-x-hidden">
+        <!-- BLOCK 0 — NAVIGATION (Shared Component) -->
+        <nav class="fixed top-0 w-full z-50 bg-surface/80 dark:bg-primary-container/80 backdrop-blur-xl border-b border-outline-variant/30 shadow-sm transition-all duration-300"
+                id="main-nav">
+                <div class="flex justify-between items-center px-gutter py-4 max-w-container-max mx-auto">
+                        <a class="font-display text-headline-md font-bold text-primary dark:text-on-primary-fixed"
+                                href="#">
+                                <div class="flex items-center gap-2"><span
+                                                class="material-symbols-outlined text-on-tertiary-container"
+                                                style="font-size: 32px;">shield</span><span class="">Smart Work Safe</span></div>
+                        </a>
+                        <div class="hidden lg:flex gap-6 items-center"><a
+                                        class="font-body-md text-[16px] font-semibold text-on-surface-variant hover:text-secondary transition-colors hover:opacity-90 active:scale-95 duration-200"
+                                        href="#vande">Nguy cơ</a><a
+                                        class="font-body-md text-[16px] font-semibold text-on-surface-variant hover:text-secondary transition-colors hover:opacity-90 active:scale-95 duration-200"
+                                        href="#giaiphap">Giải pháp</a><a
+                                        class="font-body-md text-[16px] font-semibold text-on-surface-variant hover:text-secondary transition-colors hover:opacity-90 active:scale-95 duration-200"
+                                        href="#lotrinh">Quy trình</a><a
+                                        class="font-body-md text-[16px] font-semibold text-on-surface-variant hover:text-secondary transition-colors hover:opacity-90 active:scale-95 duration-200"
+                                        href="#giangvien">Chuyên gia</a><a
+                                        class="font-body-md text-[16px] font-semibold text-on-surface-variant hover:text-secondary transition-colors hover:opacity-90 active:scale-95 duration-200"
+                                        href="#danhgia">Đánh giá</a><a
+                                        class="font-body-md text-[16px] font-semibold text-on-surface-variant hover:text-secondary transition-colors hover:opacity-90 active:scale-95 duration-200"
+                                        href="#faq">FAQ</a></div>
+                        <a class="hidden lg:inline-block bg-on-tertiary-container text-white font-label-md px-6 py-2 rounded-full hover:opacity-90 transition-all active:scale-95 duration-200 shadow-md cta-glow animate-pulse"
+                                href="#dangky">
+                                Bảo vệ ngay
+                        </a>
+                        <button class="lg:hidden text-primary">
+                                <span class="material-symbols-outlined" style="font-size: 28px;">menu</span>
+                        </button>
+                </div>
+        </nav>
+
+        <!-- BLOCK 1 — HERO -->
+        <section class="relative pt-32 pb-24 lg:pt-48 lg:pb-32 overflow-hidden flex items-center min-h-[921px]">
+                <div class="absolute inset-0 z-0">
+                        <div class="bg-cover bg-no-repeat w-full h-full opacity-30 lg:opacity-100"
+                                style="background-image: url('images/hero_banner.png'); background-position: right 15% center;"></div>
+                        <div class="absolute inset-y-0 left-0 w-[50%] bg-gradient-to-r from-white via-white/90 to-transparent hidden lg:block" style="pointer-events: none;"></div>
+                </div>
+                <div class="max-w-container-max mx-auto px-gutter relative z-10 w-full text-center lg:text-left"
+                        style="pointer-events:none;">
+                        <div class="max-w-lg" style="pointer-events:auto;">
+                                <div class="flex flex-col gap-6">
+                                        <div class="hero-badge w-max mx-auto lg:mx-0">
+                                                Bảo hiểm việc làm thế hệ mới
+                                        </div>
+                                        <h1 class="font-display hero-title-main">
+                                                <span class="block text-primary">MẤT VIỆC BẤT NGỜ,</span>
+                                                <span class="gradient-text">Không cần lo lắng!</span>
+                                        </h1>
+                                        <p class="hero-subtitle text-secondary">
+                                                SMART WORK SAFE! 48h Có Ngay Việc Mới
+                                        </p>
+                                        <p class="font-body-lg text-body-lg text-on-surface-variant/90 max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+                                                Bạn có biết, điều đáng sợ nhất của việc mất việc không phải là phải chia tay công ty cũ, mà là cảm giác chênh vênh khi thu nhập bị gián đoạn, hóa đơn vẫn bủa vây và cuộc sống bỗng chốc đảo lộn?
+                                        </p>
+                                        <p class="font-body-md text-on-surface-variant/80 max-w-2xl mx-auto lg:mx-0">
+                                                Trong bối cảnh thị trường biến động, làn sóng tinh giản biên chế do AI hay những thông báo phá sản đột ngột có thể ập đến bất cứ lúc nào. Đừng để bản thân rơi vào thế bị động!
+                                        </p>
+                                        <div class="pt-4 flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
+                                                <a class="bg-on-tertiary-container text-white cta-primary text-center uppercase flex items-center justify-center gap-2 group"
+                                                        href="#dangky">
+                                                        ĐĂNG KÝ BẢO VỆ SỰ NGHIỆP
+                                                        <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">arrow_forward</span>
+                                                </a>
+                                        </div>
+                                </div>
+                        </div>
+                </div>
+        </section>
+
+        <!-- BLOCK 2 — PAIN POINTS -->
+        <section class="py-section-padding bg-surface-container-low" id="vande">
+                <div class="max-w-container-max mx-auto px-gutter">
+                        <div class="text-center mb-16">
+                                <h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary mb-4">
+                                        Bạn có đang lo lắng trước làn sóng sa thải?</h2>
+                                <div class="w-24 h-1 bg-on-tertiary-container mx-auto rounded-full"></div>
+                        </div>
+                        <div class="grid md:grid-cols-2 gap-12 items-center">
+                                <div class="space-y-6">
+                                        <div class="pain-item flex items-start gap-4 p-4 rounded-xl transition-colors border border-transparent">
+                                                <div class="flex-shrink-0 w-10 h-10 rounded-full bg-error-container text-error flex items-center justify-center">
+                                                        <span class="material-symbols-outlined">warning</span>
+                                                </div>
+                                                <div>
+                                                        <h3 class="font-headline-md text-[20px] mb-2 text-on-surface">
+                                                                Thu nhập bị gián đoạn đột ngột?</h3>
+                                                        <p class="font-body-md text-on-surface-variant">Hóa đơn sinh hoạt, tiền nhà, học phí vẫn bủa vây trong khi nguồn tài chính chính của bạn bị cắt đứt.</p>
+                                                </div>
+                                        </div>
+                                        <div class="pain-item flex items-start gap-4 p-4 rounded-xl transition-colors border border-transparent">
+                                                <div class="flex-shrink-0 w-10 h-10 rounded-full bg-error-container text-error flex items-center justify-center">
+                                                        <span class="material-symbols-outlined">warning</span>
+                                                </div>
+                                                <div>
+                                                        <h3 class="font-headline-md text-[20px] mb-2 text-on-surface">
+                                                                Doanh nghiệp đột ngột phá sản?</h3>
+                                                        <p class="font-body-md text-on-surface-variant">Sự cố không thể lường trước khiến cả tập thể bị sa thải, để lại bạn trong trạng thái chênh vênh không kịp chuẩn bị.</p>
+                                                </div>
+                                        </div>
+                                        <div class="pain-item flex items-start gap-4 p-4 rounded-xl transition-colors border border-transparent">
+                                                <div class="flex-shrink-0 w-10 h-10 rounded-full bg-error-container text-error flex items-center justify-center">
+                                                        <span class="material-symbols-outlined">warning</span>
+                                                </div>
+                                                <div>
+                                                        <h3 class="font-headline-md text-[20px] mb-2 text-on-surface">
+                                                                Làn sóng tinh giản biên chế do AI?</h3>
+                                                        <p class="font-body-md text-on-surface-variant">Công nghệ AI thay đổi từng ngày, những nhân sự chủ chốt cũng có thể trở thành người thất nghiệp chỉ sau một đêm.</p>
+                                                </div>
+                                        </div>
+                                        <div class="pain-item flex items-start gap-4 p-4 rounded-xl transition-colors border border-transparent">
+                                                <div class="flex-shrink-0 w-10 h-10 rounded-full bg-error-container text-error flex items-center justify-center">
+                                                        <span class="material-symbols-outlined">warning</span>
+                                                </div>
+                                                <div>
+                                                        <h3 class="font-headline-md text-[20px] mb-2 text-on-surface">
+                                                                Áp lực tâm lý đè nặng?</h3>
+                                                        <p class="font-body-md text-on-surface-variant">Cảm giác lo âu, thất vọng và tự ti đè nặng mỗi ngày khi phải loay hoay gửi CV khắp nơi mà không nhận được phản hồi.</p>
+                                                </div>
+                                        </div>
+                                        <div class="pain-item flex items-start gap-4 p-4 rounded-xl transition-colors border border-transparent">
+                                                <div class="flex-shrink-0 w-10 h-10 rounded-full bg-error-container text-error flex items-center justify-center">
+                                                        <span class="material-symbols-outlined">warning</span>
+                                                </div>
+                                                <div>
+                                                        <h3 class="font-headline-md text-[20px] mb-2 text-on-surface">
+                                                                Chấp nhận công việc lương thấp vì túng quẫn?</h3>
+                                                        <p class="font-body-md text-on-surface-variant">Vì không thể gián đoạn thu nhập quá lâu, bạn buộc phải nhắm mắt chọn đại công việc không phù hợp với năng lực thực sự.</p>
+                                                </div>
+                                        </div>
+                                </div>
+                                <div class="relative h-full min-h-[400px] rounded-2xl overflow-hidden shadow-lg">
+                                        <img class="absolute inset-0 w-full h-full object-cover"
+                                                alt="Layoff and job loss financial stress"
+                                                src="images/pain_points.png">
+                                </div>
+                        </div>
+                </div>
+        </section>
+
+        <!-- BLOCK 3 — CONSEQUENCES -->
+        <section class="py-section-padding bg-background">
+                <div class="max-w-container-max mx-auto px-gutter">
+                        <div class="text-center mb-16">
+                                <h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary mb-4">
+                                        Hệ lụy khôn lường khi không có kế hoạch dự phòng</h2>
+                                <div class="w-24 h-1 bg-on-tertiary-container mx-auto rounded-full"></div>
+                        </div>
+                        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                                <div class="p-8 bg-surface-container-low rounded-2xl border border-outline-variant/20 hover:border-error/30 transition-all group">
+                                        <span class="material-symbols-outlined text-error text-4xl mb-4 block">trending_down</span>
+                                        <h3 class="font-headline-md text-primary mb-3">Tài chính cạn kiệt</h3>
+                                        <p class="font-body-md text-on-surface-variant">Tiền tiết kiệm nhanh chóng bốc hơi chỉ sau vài tháng thất nghiệp, kéo theo gánh nặng nợ nần chồng chất.</p>
+                                </div>
+                                <div class="p-8 bg-surface-container-low rounded-2xl border border-outline-variant/20 hover:border-error/30 transition-all group">
+                                        <span class="material-symbols-outlined text-error text-4xl mb-4 block">heart_broken</span>
+                                        <h3 class="font-headline-md text-primary mb-3">Rạn nứt gia đình</h3>
+                                        <p class="font-body-md text-on-surface-variant">Mất cân bằng tài chính gây ra mâu thuẫn lớn, đe dọa sự yên ấm và bình an của tổ ấm nhỏ.</p>
+                                </div>
+                                <div class="p-8 bg-surface-container-low rounded-2xl border border-outline-variant/20 hover:border-error/30 transition-all group">
+                                        <span class="material-symbols-outlined text-error text-4xl mb-4 block">psychology</span>
+                                        <h3 class="font-headline-md text-primary mb-3">Khủng hoảng tâm lý</h3>
+                                        <p class="font-body-md text-on-surface-variant">Cảm giác bế tắc, bất tài và lo sợ tương lai tàn phá nặng nề sức khỏe tinh thần và thể chất của bạn.</p>
+                                </div>
+                                <div class="p-8 bg-surface-container-low rounded-2xl border border-outline-variant/20 hover:border-error/30 transition-all group">
+                                        <span class="material-symbols-outlined text-error text-4xl mb-4 block">work_history</span>
+                                        <h3 class="font-headline-md text-primary mb-3">Gián đoạn sự nghiệp</h3>
+                                        <p class="font-body-md text-on-surface-variant">Khoảng trống thất nghiệp dài hạn trên CV làm giảm mạnh ưu thế cạnh tranh của bạn trong mắt nhà tuyển dụng.</p>
+                                </div>
+                                <div class="p-8 bg-surface-container-low rounded-2xl border border-outline-variant/20 hover:border-error/30 transition-all group">
+                                        <span class="material-symbols-outlined text-error text-4xl mb-4 block">gavel</span>
+                                        <h3 class="font-headline-md text-primary mb-3">Bị ép lương</h3>
+                                        <p class="font-body-md text-on-surface-variant">Khi cần việc gấp để trang trải cuộc sống, bạn dễ dàng chấp nhận lời mời lương thấp và chế độ đãi ngộ kém.</p>
+                                </div>
+                                <div class="p-8 bg-surface-container-low rounded-2xl border border-outline-variant/20 hover:border-error/30 transition-all group">
+                                        <span class="material-symbols-outlined text-error text-4xl mb-4 block">history_toggle_off</span>
+                                        <h3 class="font-headline-md text-primary mb-3">Tụt hậu kỹ năng</h3>
+                                        <p class="font-body-md text-on-surface-variant">Xa rời môi trường làm việc thực chiến làm thui chột năng lực, khiến bạn tụt lại phía sau tốc độ thị trường.</p>
+                                </div>
+                        </div>
+                </div>
+        </section>
+
+        <!-- BLOCK 4 — WHY THIS PROGRAM -->
+        <section class="py-section-padding bg-surface">
+                <div class="max-w-container-max mx-auto px-gutter">
+                        <div class="text-center mb-16">
+                                <h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary mb-4">
+                                        Vì sao Smart Work Safe là giải pháp tối ưu?</h2>
+                                <div class="w-24 h-1 bg-on-tertiary-container mx-auto rounded-full"></div>
+                        </div>
+                        <div class="grid md:grid-cols-3 gap-8 max-w-5xl mx-auto">
+                                <!-- Card 1 -->
+                                <div class="why-card text-center p-8 bg-surface-container-low rounded-2xl border border-outline-variant/20">
+                                        <div class="w-16 h-16 rounded-full bg-secondary-fixed/50 flex items-center justify-center mx-auto mb-5">
+                                                <span class="material-symbols-outlined text-secondary" style="font-size:32px">admin_panel_settings</span>
+                                        </div>
+                                        <h3 class="font-headline-md text-primary mb-3" style="font-size:20px">Tấm khiên vững chắc</h3>
+                                        <p class="font-body-md text-on-surface-variant">Chúng tôi không chỉ đồng hành mà còn cam kết bảo vệ toàn diện sự nghiệp của bạn trước mọi rủi ro biến động thị trường.</p>
+                                </div>
+                                <!-- Card 2 -->
+                                <div class="why-card text-center p-8 bg-error-container/20 rounded-2xl border border-error/20">
+                                        <div class="w-16 h-16 rounded-full bg-error-container/50 flex items-center justify-center mx-auto mb-5">
+                                                <span class="material-symbols-outlined text-error" style="font-size:32px">emergency_share</span>
+                                        </div>
+                                        <h3 class="font-headline-md text-error mb-3" style="font-size:20px">Phản ứng thần tốc</h3>
+                                        <p class="font-body-md text-on-surface-variant">Khác biệt hoàn toàn với bảo hiểm thất nghiệp truyền thống phải chờ đợi làm hồ sơ lâu ngày, chúng tôi kết nối việc làm mới chỉ trong 48 tiếng.</p>
+                                </div>
+                                <!-- Card 3 -->
+                                <div class="why-card text-center p-8 bg-on-tertiary-container/10 rounded-2xl border border-on-tertiary-container/20">
+                                        <div class="w-16 h-16 rounded-full bg-tertiary-fixed flex items-center justify-center mx-auto mb-5">
+                                                <span class="material-symbols-outlined text-on-tertiary-container" style="font-size:32px">handshake</span>
+                                        </div>
+                                        <h3 class="font-headline-md text-on-tertiary-container mb-3" style="font-size:20px">Cam kết tương lai</h3>
+                                        <p class="font-body-md text-on-surface-variant">Smart Work Safe không chỉ là bảo hiểm – Đó là lời cam kết đồng hành, bảo vệ dòng tiền thu nhập của bạn bền vững.</p>
+                                </div>
+                        </div>
+                </div>
+        </section>
+
+        <!-- BLOCK 5 — FUTURE VISION -->
+        <section class="py-section-padding bg-background">
+                <div class="max-w-container-max mx-auto px-gutter">
+                        <div class="text-center mb-16">
+                                <h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary mb-4">
+                                        Giải pháp toàn diện giúp bạn vượt qua khủng hoảng</h2>
+                                <div class="w-24 h-1 bg-on-tertiary-container mx-auto rounded-full"></div>
+                        </div>
+                        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                                <div class="p-6 glass-panel rounded-xl text-center">
+                                        <span class="material-symbols-outlined text-on-tertiary-container text-5xl mb-4">speed</span>
+                                        <p class="font-body-md text-on-surface-variant font-semibold">Có việc mới trong 48 giờ khi gặp sự cố cắt giảm hoặc phá sản.</p>
+                                </div>
+                                <div class="p-6 glass-panel rounded-xl text-center">
+                                        <span class="material-symbols-outlined text-on-tertiary-container text-5xl mb-4">payments</span>
+                                        <p class="font-body-md text-on-surface-variant font-semibold">Không gián đoạn thu nhập, bảo trợ dòng tiền sinh hoạt gia đình ổn định.</p>
+                                </div>
+                                <div class="p-6 glass-panel rounded-xl text-center">
+                                        <span class="material-symbols-outlined text-on-tertiary-container text-5xl mb-4">verified_user</span>
+                                        <p class="font-body-md text-on-surface-variant font-semibold">Bảo vệ toàn diện cuộc sống, xóa bỏ 100% áp lực tâm lý bất ổn.</p>
+                                </div>
+                        </div>
+                </div>
+        </section>
+
+        <!-- BLOCK 6 — SOLUTION (Bento Grid) -->
+        <section class="py-section-padding bg-surface-container-low relative" id="giaiphap">
+                <div class="absolute inset-0 opacity-5"
+                        style="background-image: radial-gradient(#1d4ed8 1px, transparent 1px); background-size: 32px 32px;">
+                </div>
+                <div class="max-w-container-max mx-auto px-gutter relative z-10">
+                        <div class="text-center mb-16 max-w-3xl mx-auto">
+                                <span class="text-secondary font-label-md tracking-widest uppercase mb-2 block">Lá chắn sự nghiệp</span>
+                                <h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary mb-6">
+                                        Smart Work Safe bảo vệ bạn bằng cách nào?</h2>
+                                <p class="font-body-lg text-on-surface-variant">Không chỉ là giải pháp kết nối, chúng tôi mang tới một hệ thống an sinh nghề nghiệp toàn diện nhất dành cho bạn.</p>
+                        </div>
+                        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                                <!-- Card 1 -->
+                                <div class="glass-panel p-8 rounded-2xl flex flex-col items-start gap-6 hover:-translate-y-2 transition-transform duration-300 shadow-sm">
+                                        <div class="w-14 h-14 rounded-xl bg-secondary-fixed flex items-center justify-center text-secondary">
+                                                <span class="material-symbols-outlined" data-weight="fill"
+                                                        style="font-size: 32px;">bolt</span>
+                                        </div>
+                                        <div>
+                                                <h3 class="font-headline-md text-primary mb-3">Kết nối thần tốc (48h)</h3>
+                                                <p class="font-body-md text-on-surface-variant">Ngay khi kích hoạt trạng thái mất việc, hệ thống tự động lọc và khớp nối chuyên môn của bạn với danh sách hơn 500+ doanh nghiệp đối tác tuyển dụng khẩn cấp.</p>
+                                        </div>
+                                </div>
+                                <!-- Card 2 -->
+                                <div class="glass-panel p-8 rounded-2xl flex flex-col items-start gap-6 hover:-translate-y-2 transition-transform duration-300 shadow-sm border-secondary/20">
+                                        <div class="w-14 h-14 rounded-xl bg-tertiary-fixed flex items-center justify-center text-on-tertiary-container">
+                                                <span class="material-symbols-outlined" data-weight="fill"
+                                                        style="font-size: 32px;">shield</span>
+                                        </div>
+                                        <div>
+                                                <h3 class="font-headline-md text-primary mb-3">Duy trì thu nhập liên tục</h3>
+                                                <p class="font-body-md text-on-surface-variant">Cung cấp phương án chuyển giao công việc liền mạch, hạn chế tối đa việc gián đoạn thu nhập để gia đình bạn luôn trong vòng an toàn tài chính.</p>
+                                        </div>
+                                </div>
+                                <!-- Card 3 -->
+                                <div class="glass-panel p-8 rounded-2xl flex flex-col items-start gap-6 hover:-translate-y-2 transition-transform duration-300 shadow-sm border-tertiary-fixed/30 relative overflow-hidden">
+                                        <div class="absolute top-0 right-0 w-32 h-32 bg-on-tertiary-container/10 rounded-full blur-2xl -mr-10 -mt-10">
+                                        </div>
+                                        <div class="w-14 h-14 rounded-xl bg-secondary-fixed flex items-center justify-center text-secondary">
+                                                <span class="material-symbols-outlined" data-weight="fill"
+                                                        style="font-size: 32px;">trending_up</span>
+                                        </div>
+                                        <div class="relative z-10">
+                                                <h3 class="font-headline-md text-primary mb-3">Nâng cấp năng lực liên tục</h3>
+                                                <p class="font-body-md text-on-surface-variant">Trong thời gian tham gia, thành viên được đào tạo miễn phí các kỹ năng thực chiến và ứng dụng AI để liên tục gia tăng giá trị bản thân trên thị trường.</p>
+                                        </div>
+                                </div>
+                        </div>
+                </div>
+        </section>
+
+        <!-- BLOCK 7 — TARGET AUDIENCE -->
+        <section class="py-section-padding bg-background">
+                <div class="max-w-container-max mx-auto px-gutter">
+                        <div class="text-center mb-16">
+                                <h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary mb-4">
+                                        Ai nên sở hữu tấm khiên Smart Work Safe?</h2>
+                                <div class="w-24 h-1 bg-on-tertiary-container mx-auto rounded-full"></div>
+                        </div>
+                        <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+                                <div class="p-6 glass-panel rounded-xl text-center hover:-translate-y-2 transition-transform">
+                                        <span class="material-symbols-outlined text-secondary text-4xl mb-4">badge</span>
+                                        <h3 class="font-headline-md text-primary mb-2 text-xl">Dân văn phòng</h3>
+                                        <p class="font-body-md text-on-surface-variant">Bộ phận dễ chịu ảnh hưởng bởi làn sóng tự động hóa, cắt giảm ngân sách như Marketing, Admin, Kế toán...</p>
+                                </div>
+                                <div class="p-6 glass-panel rounded-xl text-center hover:-translate-y-2 transition-transform">
+                                        <span class="material-symbols-outlined text-secondary text-4xl mb-4">manage_accounts</span>
+                                        <h3 class="font-headline-md text-primary mb-2 text-xl">Quản lý cấp trung</h3>
+                                        <p class="font-body-md text-on-surface-variant">Trưởng phòng, Trưởng nhóm muốn đảm bảo tính ổn định sự nghiệp trước các cuộc tái cơ cấu tổ chức.</p>
+                                </div>
+                                <div class="p-6 glass-panel rounded-xl text-center hover:-translate-y-2 transition-transform">
+                                        <span class="material-symbols-outlined text-secondary text-4xl mb-4">family_restroom</span>
+                                        <h3 class="font-headline-md text-primary mb-2 text-xl">Trụ cột tài chính</h3>
+                                        <p class="font-body-md text-on-surface-variant">Những người có gánh nặng hóa đơn gia đình, khoản vay ngân hàng cần sự ổn định thu nhập tuyệt đối.</p>
+                                </div>
+                                <div class="p-6 glass-panel rounded-xl text-center hover:-translate-y-2 transition-transform">
+                                        <span class="material-symbols-outlined text-secondary text-4xl mb-4">work</span>
+                                        <h3 class="font-headline-md text-primary mb-2 text-xl">Freelancer tự do</h3>
+                                        <p class="font-body-md text-on-surface-variant">Người làm việc tự do muốn thiết lập một phương án dự phòng khi các dự án lớn gặp trục trặc bất ngờ.</p>
+                                </div>
+                        </div>
+                </div>
+        </section>
+
+        <!-- BLOCK 8 — ROADMAP -->
+        <section class="py-section-padding bg-surface" id="lotrinh">
+                <div class="max-w-container-max mx-auto px-gutter">
+                        <div class="text-center mb-16">
+                                <h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary mb-4">
+                                        Quy trình hoạt động của Smart Work Safe</h2>
+                                <div class="w-24 h-1 bg-on-tertiary-container mx-auto rounded-full"></div>
+                        </div>
+                        <div class="space-y-8 max-w-4xl mx-auto">
+                                <!-- Phase 1 -->
+                                <div class="flex gap-6">
+                                        <div class="w-16 h-16 rounded-full bg-secondary-fixed flex items-center justify-center shrink-0">
+                                                <span class="font-display text-2xl text-secondary">01</span>
+                                        </div>
+                                        <div>
+                                                <h3 class="font-headline-md text-primary mb-2">Đăng ký &amp; Khởi tạo hồ sơ năng lực</h3>
+                                                <p class="font-body-md text-on-surface-variant">Bạn cung cấp thông tin chuyên môn, kinh nghiệm thực tế để hệ thống đồng bộ và tối ưu hóa hồ sơ ứng tuyển tự động.</p>
+                                        </div>
+                                </div>
+                                <!-- Phase 2 -->
+                                <div class="flex gap-6">
+                                        <div class="w-16 h-16 rounded-full bg-secondary-fixed flex items-center justify-center shrink-0">
+                                                <span class="font-display text-2xl text-secondary">02</span>
+                                        </div>
+                                        <div>
+                                                <h3 class="font-headline-md text-primary mb-2">Trang bị kỹ năng làm việc vượt trội</h3>
+                                                <p class="font-body-md text-on-surface-variant">Nhận ngay quyền truy cập kho học liệu, các khóa học kỹ năng thực chiến và ứng dụng AI nâng cao giá trị bản thân.</p>
+                                        </div>
+                                </div>
+                                <!-- Phase 3 -->
+                                <div class="flex gap-6">
+                                        <div class="w-16 h-16 rounded-full bg-secondary-fixed flex items-center justify-center shrink-0">
+                                                <span class="font-display text-2xl text-secondary">03</span>
+                                        </div>
+                                        <div>
+                                                <h3 class="font-headline-md text-primary mb-2">Trạng thái bảo vệ kích hoạt</h3>
+                                                <p class="font-body-md text-on-surface-variant">Hệ thống duy trì giám sát và bảo vệ sự nghiệp của bạn. Bạn tự tin làm việc mà không cần lo lắng các biến động thị trường.</p>
+                                        </div>
+                                </div>
+                                <!-- Phase 4 -->
+                                <div class="flex gap-6">
+                                        <div class="w-16 h-16 rounded-full bg-secondary-fixed flex items-center justify-center shrink-0">
+                                                <span class="font-display text-2xl text-secondary">04</span>
+                                        </div>
+                                        <div>
+                                                <h3 class="font-headline-md text-primary mb-2">Kích hoạt quy trình khẩn cấp khi mất việc</h3>
+                                                <p class="font-body-md text-on-surface-variant">Khi có sự cố sa thải hay phá sản từ doanh nghiệp cũ, bạn thông báo lên hệ thống để kích hoạt quy trình tìm việc khẩn cấp.</p>
+                                        </div>
+                                </div>
+                                <!-- Phase 5 -->
+                                <div class="flex gap-6">
+                                        <div class="w-16 h-16 rounded-full bg-secondary-fixed flex items-center justify-center shrink-0">
+                                                <span class="font-display text-2xl text-secondary">05</span>
+                                        </div>
+                                        <div>
+                                                <h3 class="font-headline-md text-primary mb-2">Nhận bàn giao công việc tương đương trong 48h</h3>
+                                                <p class="font-body-md text-on-surface-variant">Hệ thống khớp nối và sắp xếp lịch phỏng vấn nhanh, bàn giao công việc mới có mức lương tương đương trong vòng 48 giờ.</p>
+                                        </div>
+                                </div>
+                        </div>
+                </div>
+        </section>
+
+        <!-- BLOCK 9 — VIDEO INTRO -->
+        <section class="py-section-padding bg-background text-center">
+                <div class="max-w-container-max mx-auto px-gutter">
+                        <h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary mb-8">Tìm hiểu về Bảo hiểm việc làm Smart Work Safe</h2>
+                        <div class="w-full max-w-4xl mx-auto aspect-video bg-surface-container-high rounded-2xl flex items-center justify-center shadow-lg relative group cursor-pointer">
+                                <span class="material-symbols-outlined text-6xl text-secondary opacity-70 group-hover:opacity-100 transition-opacity">play_circle</span>
+                                <p class="absolute bottom-4 left-4 font-label-md text-on-surface-variant">Video Giới Thiệu Giải Pháp (Nhấp để xem)</p>
+                        </div>
+                </div>
+        </section>
+
+        <!-- BLOCK 10 — MENTOR -->
+        <section class="py-section-padding bg-surface" id="giangvien">
+                <div class="max-w-container-max mx-auto px-gutter">
+                        <div class="text-center mb-16">
+                                <h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary mb-4">
+                                        Người sáng lập &amp; Đội ngũ đồng hành</h2>
+                                <div class="w-24 h-1 bg-on-tertiary-container mx-auto rounded-full"></div>
+                        </div>
+                        <div class="grid md:grid-cols-2 gap-12 items-center">
+                                <div class="w-full aspect-square bg-surface-container-high rounded-2xl flex items-center justify-center overflow-hidden">
+                                        <img alt="Minh Nguyen Founder Smart Work Safe" class="w-full h-full object-cover"
+                                                src="images/mentor.png">
+                                </div>
+                                <div class="mentor-info">
+                                        <h3 class="mentor-name">Mr. Minh Nguyễn</h3>
+                                        <p class="mentor-title">Giám đốc Phát triển Sự nghiệp &amp; Sáng lập Smart Work Safe</p>
+
+                                        <p class="mentor-bio">
+                                                Với hơn <strong>15 năm kinh nghiệm</strong> làm quản lý nhân sự cấp cao tại các tập đoàn công nghệ hàng đầu, Mr. Minh Nguyễn đã chứng kiến hàng ngàn đợt sóng sa thải làm xáo trộn cuộc sống của người đi làm văn phòng. Nhận thấy sự cấp thiết của một lá chắn vững chắc bảo vệ người lao động, ông đã đồng sáng lập <strong>Smart Work Safe</strong> để mang tới giải pháp an sinh sự nghiệp, kết nối nhanh việc làm mới tương đương chỉ trong 48 tiếng.
+                                        </p>
+
+                                        <div class="mentor-stats">
+                                                <div class="stat-card">
+                                                        <span class="stat-val">15+</span>
+                                                        <span class="stat-label">Năm kinh nghiệm nhân sự</span>
+                                                </div>
+                                                <div class="stat-card">
+                                                        <span class="stat-val">500+</span>
+                                                        <span class="stat-label">Doanh nghiệp đối tác liên kết</span>
+                                                </div>
+                                                <div class="stat-card">
+                                                        <span class="stat-val">10K+</span>
+                                                        <span class="stat-label">Nhân sự được bảo vệ</span>
+                                                </div>
+                                        </div>
+                                </div>
+                        </div>
+                </div>
+        </section>
+
+        <!-- BLOCK 11 — VALUES RECEIVED -->
+        <section class="py-section-padding bg-background" id="giatri">
+                <div class="max-w-container-max mx-auto px-gutter">
+                        <div class="text-center mb-16">
+                                <h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary mb-4">
+                                        Giá trị vượt trội khi đồng hành cùng chúng tôi</h2>
+                                <div class="w-24 h-1 bg-on-tertiary-container mx-auto rounded-full"></div>
+                        </div>
+                        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                                <div class="value-card p-6 border border-surface-variant rounded-xl">
+                                        <h3 class="font-headline-md text-secondary mb-2 text-lg">1. Cam kết việc làm 48h</h3>
+                                        <p class="font-body-md text-on-surface-variant">Tìm việc tương thích nhanh chóng để giải quyết ngay cuộc khủng hoảng mất việc.</p>
+                                </div>
+                                <div class="value-card p-6 border border-surface-variant rounded-xl">
+                                        <h3 class="font-headline-md text-secondary mb-2 text-lg">2. Hỗ trợ thu nhập liên tục</h3>
+                                        <p class="font-body-md text-on-surface-variant">Không lo hóa đơn bủa vây, ổn định cuộc sống cho chính bạn và gia đình.</p>
+                                </div>
+                                <div class="value-card p-6 border border-surface-variant rounded-xl">
+                                        <h3 class="font-headline-md text-secondary mb-2 text-lg">3. Mạng lưới 500+ đối tác</h3>
+                                        <p class="font-body-md text-on-surface-variant">Tiếp cận trực tiếp các nhà tuyển dụng uy tín mà không cần thông qua trung gian.</p>
+                                </div>
+                                <div class="value-card p-6 border border-surface-variant rounded-xl">
+                                        <h3 class="font-headline-md text-secondary mb-2 text-lg">4. Cố vấn sự nghiệp 1-1</h3>
+                                        <p class="font-body-md text-on-surface-variant">Định hướng nghề nghiệp dài hạn cùng các chuyên gia tuyển dụng hàng đầu.</p>
+                                </div>
+                                <div class="value-card p-6 border border-surface-variant rounded-xl">
+                                        <h3 class="font-headline-md text-secondary mb-2 text-lg">5. Kho học liệu AI thực chiến</h3>
+                                        <p class="font-body-md text-on-surface-variant">Đào tạo miễn phí cách ứng dụng AI tăng 3 lần hiệu suất làm việc hàng ngày.</p>
+                                </div>
+                                <div class="value-card p-6 border border-surface-variant rounded-xl">
+                                        <h3 class="font-headline-md text-secondary mb-2 text-lg">6. Chứng nhận Smart Work</h3>
+                                        <p class="font-body-md text-on-surface-variant">Khẳng định năng lực làm việc thông minh và thích ứng công nghệ mới.</p>
+                                </div>
+                        </div>
+                </div>
+        </section>
+
+        <!-- BLOCK 12 — TESTIMONIALS -->
+        <section class="py-section-padding bg-surface-container-low" id="danhgia">
+                <div class="max-w-container-max mx-auto px-gutter">
+                        <div class="text-center mb-16">
+                                <h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary mb-4">
+                                        Câu chuyện thực tế từ những người đã tham gia</h2>
+                                <div class="w-24 h-1 bg-on-tertiary-container mx-auto rounded-full"></div>
+                        </div>
+                        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                                <div class="bg-surface p-6 rounded-2xl shadow-sm border border-surface-variant hover:shadow-lg transition-shadow">
+                                        <div class="star-rating"></div>
+                                        <div class="flex items-center gap-4 mb-4">
+                                                <div class="w-12 h-12 rounded-full bg-surface-container-high overflow-hidden">
+                                                        <img alt="Nguyễn Văn A" class="w-full h-full object-cover"
+                                                                src="images/testimonial_user1.png">
+                                                </div>
+                                                <div>
+                                                        <p class="font-headline-md text-sm text-primary">Nguyễn Văn A</p>
+                                                        <p class="font-label-md text-xs text-on-surface-variant">Kỹ sư Phần mềm</p>
+                                                </div>
+                                        </div>
+                                        <p class="font-body-md text-on-surface-variant italic">"Tháng trước công ty tôi tuyên bố giải thể đột ngột. May nhờ có gói bảo vệ của Smart Work Safe, tôi được kết nối phỏng vấn và đi làm ở công ty mới chỉ sau 2 ngày. Thu nhập không hề bị gián đoạn."</p>
+                                </div>
+                                <div class="bg-surface p-6 rounded-2xl shadow-sm border border-surface-variant hover:shadow-lg transition-shadow">
+                                        <div class="star-rating"></div>
+                                        <div class="flex items-center gap-4 mb-4">
+                                                <div class="w-12 h-12 rounded-full bg-surface-container-high overflow-hidden">
+                                                        <img alt="Trần Thị B" class="w-full h-full object-cover"
+                                                                src="images/testimonial_user2.png">
+                                                </div>
+                                                <div>
+                                                        <p class="font-headline-md text-sm text-primary">Trần Thị B</p>
+                                                        <p class="font-label-md text-xs text-on-surface-variant">Content Creator</p>
+                                                </div>
+                                        </div>
+                                        <p class="font-body-md text-on-surface-variant italic">"Làn sóng cắt giảm nhân sự do AI quét qua phòng marketing của tôi. Nhờ Smart Work Safe đã hỗ trợ tôi kết nối với một vị trí mới tương đương, giúp tôi giữ vững cuộc sống gia đình ổn định."</p>
+                                </div>
+                                <div class="bg-surface p-6 rounded-2xl shadow-sm border border-surface-variant hover:shadow-lg transition-shadow">
+                                        <div class="star-rating"></div>
+                                        <div class="flex items-center gap-4 mb-4">
+                                                <div class="w-12 h-12 rounded-full bg-surface-container-high overflow-hidden">
+                                                        <img alt="Lê Văn C" class="w-full h-full object-cover"
+                                                                src="images/testimonial_user3.png">
+                                                </div>
+                                                <div>
+                                                        <p class="font-headline-md text-sm text-primary">Lê Văn C</p>
+                                                        <p class="font-label-md text-xs text-on-surface-variant">Chuyên viên HR</p>
+                                                </div>
+                                        </div>
+                                        <p class="font-body-md text-on-surface-variant italic">"Với tôi, Smart Work Safe là tấm khiên vững chắc nhất. Thay vì lo lắng về biến động thị trường, tôi hoàn toàn tự tin cống hiến và phát triển sự nghiệp của mình."</p>
+                                </div>
+                        </div>
+                </div>
+        </section>
+
+        <!-- BLOCK 13 — SPECIAL GIFTS -->
+        <section class="py-section-padding bg-background" id="quatang">
+                <div class="max-w-container-max mx-auto px-gutter">
+                        <div class="text-center mb-16">
+                                <h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary mb-4">
+                                        Quà tặng đặc quyền khi đăng ký bảo vệ hôm nay</h2>
+                                <div class="w-24 h-1 bg-on-tertiary-container mx-auto rounded-full"></div>
+                        </div>
+                        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                                <div class="p-4 bg-secondary-fixed/50 rounded-lg flex items-start gap-4">
+                                        <span class="material-symbols-outlined text-secondary">card_giftcard</span>
+                                        <p class="font-body-md text-on-surface">Cẩm nang đàm phán lương hiệu quả</p>
+                                </div>
+                                <div class="p-4 bg-secondary-fixed/50 rounded-lg flex items-start gap-4">
+                                        <span class="material-symbols-outlined text-secondary">card_giftcard</span>
+                                        <p class="font-body-md text-on-surface">Bộ 100+ mẫu CV chuẩn ATS chuyên nghiệp</p>
+                                </div>
+                                <div class="p-4 bg-secondary-fixed/50 rounded-lg flex items-start gap-4">
+                                        <span class="material-symbols-outlined text-secondary">card_giftcard</span>
+                                        <p class="font-body-md text-on-surface">Khóa học: Ứng dụng ChatGPT nâng cao năng suất</p>
+                                </div>
+                                <div class="p-4 bg-secondary-fixed/50 rounded-lg flex items-start gap-4">
+                                        <span class="material-symbols-outlined text-secondary">card_giftcard</span>
+                                        <p class="font-body-md text-on-surface">Ebook: Quản lý tài chính khi gặp khủng hoảng</p>
+                                </div>
+                                <div class="p-4 bg-secondary-fixed/50 rounded-lg flex items-start gap-4">
+                                        <span class="material-symbols-outlined text-secondary">card_giftcard</span>
+                                        <p class="font-body-md text-on-surface">1 giờ cố vấn sự nghiệp 1-1 cùng Chuyên gia</p>
+                                </div>
+                                <div class="p-4 bg-secondary-fixed/50 rounded-lg flex items-start gap-4">
+                                        <span class="material-symbols-outlined text-secondary">card_giftcard</span>
+                                        <p class="font-body-md text-on-surface">Vé tham gia Workshop: Xu hướng tuyển dụng AI</p>
+                                </div>
+                        </div>
+                </div>
+        </section>
+
+        <!-- BLOCK 14 — COMMITMENT -->
+        <section class="py-section-padding bg-surface-container-low">
+                <div class="max-w-container-max mx-auto px-gutter">
+                        <div class="text-center mb-16">
+                                <h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary mb-4">
+                                        Cam kết vàng từ Smart Work Safe</h2>
+                                <div class="w-24 h-1 bg-on-tertiary-container mx-auto rounded-full"></div>
+                        </div>
+                        <div class="flex flex-col md:flex-row justify-center gap-8 text-center max-w-4xl mx-auto">
+                                <div class="flex-1">
+                                        <span class="material-symbols-outlined text-4xl text-secondary mb-2">verified_user</span>
+                                        <h3 class="font-headline-md text-lg mb-2">Hoàn tiền 100%</h3>
+                                        <p class="font-body-md text-on-surface-variant text-sm">Nếu không kết nối được việc làm mới đúng tiêu chí cam kết của gói.</p>
+                                </div>
+                                <div class="flex-1">
+                                        <span class="material-symbols-outlined text-4xl text-secondary mb-2">handshake</span>
+                                        <h3 class="font-headline-md text-lg mb-2">Đồng hành trọn vẹn</h3>
+                                        <p class="font-body-md text-on-surface-variant text-sm">Bảo trợ và hỗ trợ bạn trong suốt thời gian chuyển giao công việc mới.</p>
+                                </div>
+                                <div class="flex-1">
+                                        <span class="material-symbols-outlined text-4xl text-secondary mb-2">business</span>
+                                        <h3 class="font-headline-md text-lg mb-2">Doanh nghiệp uy tín</h3>
+                                        <p class="font-body-md text-on-surface-variant text-sm">Chỉ liên kết với các đối tác tuyển dụng có chính sách đãi ngộ tốt.</p>
+                                </div>
+                                <div class="flex-1">
+                                        <span class="material-symbols-outlined text-4xl text-secondary mb-2">security</span>
+                                        <h3 class="font-headline-md text-lg mb-2">Bảo mật tuyệt đối</h3>
+                                        <p class="font-body-md text-on-surface-variant text-sm">Thông tin hồ sơ và lộ trình sự nghiệp của bạn được bảo vệ cao nhất.</p>
+                                </div>
+                        </div>
+                </div>
+        </section>
+
+        <!-- BLOCK 15 — CALL TO ACTION & BLOCK 16 — REGISTRATION -->
+        <section class="py-section-padding bg-primary text-white" id="dangky">
+                <div class="max-w-container-max mx-auto px-gutter">
+                        <div class="text-center mb-16">
+                                <h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-white mb-4">
+                                        Chủ động làm chủ tương lai ngay hôm nay</h2>
+                                <div class="w-24 h-1 bg-on-tertiary-container mx-auto rounded-full"></div>
+                        </div>
+                        <div class="grid lg:grid-cols-2 gap-16 items-center">
+                                <!-- Info -->
+                                <div>
+                                        <p class="font-body-lg text-white/80 mb-8">Việc làm có thể bất ổn, nhưng sự nghiệp của bạn thì phải luôn trong vòng an toàn. Đăng ký tham gia giải pháp bảo vệ sự nghiệp của Smart Work Safe để luôn ở vị thế chủ động.</p>
+                                        <div class="space-y-6 mb-8">
+                                                <div class="flex items-center gap-4">
+                                                        <span class="material-symbols-outlined text-secondary-fixed-dim">verified</span>
+                                                        <div>
+                                                                <p class="font-label-md text-white/60">Quyền lợi bảo vệ</p>
+                                                                <p class="font-body-md font-semibold text-white">Kết nối việc làm tương đương trong 48h khi mất việc</p>
+                                                        </div>
+                                                </div>
+                                                <div class="flex items-center gap-4">
+                                                        <span class="material-symbols-outlined text-secondary-fixed-dim">school</span>
+                                                        <div>
+                                                                <p class="font-label-md text-white/60">Đào tạo nâng cấp</p>
+                                                                <p class="font-body-md font-semibold text-white">Quyền truy cập miễn phí 10+ khóa học kỹ năng &amp; AI</p>
+                                                        </div>
+                                                </div>
+                                        </div>
+                                        <div class="price-box inline-block">
+                                                <p class="font-label-md text-white uppercase tracking-wider mb-1">
+                                                        Phí tham gia năm (Ưu đãi sớm)</p>
+                                                <div class="flex items-baseline gap-4">
+                                                        <span class="price-main font-display font-bold">990.000đ/năm</span>
+                                                        <span class="font-body-md text-outline line-through">2.000.000đ</span>
+                                                </div>
+                                        </div>
+                                </div>
+                                <!-- Form -->
+                                <div class="form-spotlight bg-surface rounded-2xl p-8 shadow-2xl">
+                                        <h3 class="font-headline-md text-primary mb-6 text-center">ĐĂNG KÝ TƯ VẤN BẢO VỆ</h3>
+                                        <form class="space-y-4">
+                                                <div>
+                                                        <label class="block font-label-md text-on-surface-variant mb-1">Họ và tên *</label>
+                                                        <input class="w-full rounded-lg border-outline-variant focus:border-secondary focus:ring-secondary/50 bg-surface-container-lowest text-on-surface px-4 py-3"
+                                                                required="" type="text" placeholder="Nguyễn Văn A">
+                                                </div>
+                                                <div>
+                                                        <label class="block font-label-md text-on-surface-variant mb-1">Số điện thoại *</label>
+                                                        <input class="w-full rounded-lg border-outline-variant focus:border-secondary focus:ring-secondary/50 bg-surface-container-lowest text-on-surface px-4 py-3"
+                                                                required="" type="tel" placeholder="0912345678">
+                                                </div>
+                                                <div>
+                                                        <label class="block font-label-md text-on-surface-variant mb-1">Email *</label>
+                                                        <input class="w-full rounded-lg border-outline-variant focus:border-secondary focus:ring-secondary/50 bg-surface-container-lowest text-on-surface px-4 py-3"
+                                                                required="" type="email" placeholder="email@viethoa.vn">
+                                                </div>
+                                                <div>
+                                                        <label class="block font-label-md text-on-surface-variant mb-1">Vị trí công việc hiện tại</label>
+                                                        <input class="w-full rounded-lg border-outline-variant focus:border-secondary focus:ring-secondary/50 bg-surface-container-lowest text-on-surface px-4 py-3"
+                                                                type="text" placeholder="Nhân viên văn phòng, Quản lý...">
+                                                </div>
+                                                <button class="w-full bg-on-tertiary-container text-white font-label-md px-6 py-4 rounded-xl hover:opacity-90 transition-all shadow-md mt-4 text-lg font-bold"
+                                                        type="submit">
+                                                        KÍCH HOẠT BẢO VỆ NGAY
+                                                </button>
+                                                <p class="text-center font-label-md text-[12px] text-outline mt-4">Thông tin của bạn được bảo mật an toàn 100%.</p>
+                                        </form>
+                                </div>
+                        </div>
+                </div>
+        </section>
+
+        <!-- BLOCK 17 — FAQ -->
+        <section class="py-section-padding bg-surface" id="faq">
+                <div class="max-w-container-max mx-auto px-gutter">
+                        <div class="text-center mb-16">
+                                <h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary mb-4">
+                                        Giải đáp thắc mắc thường gặp</h2>
+                                <div class="w-24 h-1 bg-on-tertiary-container mx-auto rounded-full"></div>
+                        </div>
+                        <div class="max-w-3xl mx-auto space-y-4">
+                                <!-- Question 1 -->
+                                <details class="bg-surface-container-lowest p-6 rounded-xl border border-surface-variant cursor-pointer group">
+                                        <summary class="font-headline-md text-lg text-primary list-none flex justify-between items-center">
+                                                Smart Work Safe hoạt động như thế nào?
+                                                <span class="material-symbols-outlined group-open:rotate-180 transition-transform">expand_more</span>
+                                        </summary>
+                                        <p class="mt-4 font-body-md text-on-surface-variant">Chúng tôi liên kết chặt chẽ với hơn 500+ doanh nghiệp uy tín. Khi bạn gặp sự cố mất việc đột ngột, hệ thống tự động kích hoạt bộ lọc và khớp hồ sơ để sắp xếp phỏng vấn và bàn giao việc mới cho bạn trong vòng 48 tiếng.</p>
+                                </details>
+                                <!-- Question 2 -->
+                                <details class="bg-surface-container-lowest p-6 rounded-xl border border-surface-variant cursor-pointer group">
+                                        <summary class="font-headline-md text-lg text-primary list-none flex justify-between items-center">
+                                                Công việc mới có tương đương công việc cũ không?
+                                                <span class="material-symbols-outlined group-open:rotate-180 transition-transform">expand_more</span>
+                                        </summary>
+                                        <p class="mt-4 font-body-md text-on-surface-variant">Có. Smart Work Safe cam kết kết nối các vị trí công việc có mức lương và mô tả nhiệm vụ tương đương từ 85% đến 100% so với vị trí gần nhất của bạn.</p>
+                                </details>
+                                <!-- Question 3 -->
+                                <details class="bg-surface-container-lowest p-6 rounded-xl border border-surface-variant cursor-pointer group">
+                                        <summary class="font-headline-md text-lg text-primary list-none flex justify-between items-center">
+                                                Có giới hạn số lần nhận hỗ trợ tìm việc không?
+                                                <span class="material-symbols-outlined group-open:rotate-180 transition-transform">expand_more</span>
+                                        </summary>
+                                        <p class="mt-4 font-body-md text-on-surface-variant">Gói bảo vệ năm hỗ trợ kết nối việc làm khẩn cấp tối đa 2 lần trong năm, nếu lý do mất việc đến từ các nguyên nhân khách quan như công ty giải thể, phá sản hoặc tinh giảm biên chế.</p>
+                                </details>
+                                <!-- Question 4 -->
+                                <details class="bg-surface-container-lowest p-6 rounded-xl border border-surface-variant cursor-pointer group">
+                                        <summary class="font-headline-md text-lg text-primary list-none flex justify-between items-center">
+                                                Thời gian chờ kích hoạt gói bảo vệ là bao lâu?
+                                                <span class="material-symbols-outlined group-open:rotate-180 transition-transform">expand_more</span>
+                                        </summary>
+                                        <p class="mt-4 font-body-md text-on-surface-variant">Gói bảo vệ sự nghiệp có hiệu lực sau 30 ngày kể từ thời điểm bạn đăng ký và đóng phí thành công để hạn chế các hành vi trục lợi bảo hiểm.</p>
+                                </details>
+                                <!-- Question 5 -->
+                                <details class="bg-surface-container-lowest p-6 rounded-xl border border-surface-variant cursor-pointer group">
+                                        <summary class="font-headline-md text-lg text-primary list-none flex justify-between items-center">
+                                                Tôi có phải đóng thêm phí khi nhận việc mới không?
+                                                <span class="material-symbols-outlined group-open:rotate-180 transition-transform">expand_more</span>
+                                        </summary>
+                                        <p class="mt-4 font-body-md text-on-surface-variant">Hoàn toàn KHÔNG. Toàn bộ quy trình giới thiệu phỏng vấn, tư vấn và bàn giao việc làm mới đều nằm trong quyền lợi thành viên và không phát sinh bất kỳ chi phí nào.</p>
+                                </details>
+                                <!-- Question 6 -->
+                                <details class="bg-surface-container-lowest p-6 rounded-xl border border-surface-variant cursor-pointer group">
+                                        <summary class="font-headline-md text-lg text-primary list-none flex justify-between items-center">
+                                                Nếu tôi tự tìm được việc thì sao?
+                                                <span class="material-symbols-outlined group-open:rotate-180 transition-transform">expand_more</span>
+                                        </summary>
+                                        <p class="mt-4 font-body-md text-on-surface-variant">Nếu bạn tự tìm được việc, Smart Work Safe vẫn tiếp tục đồng hành bảo vệ bạn ở vị trí mới và cung cấp các khóa học nâng cấp kỹ năng cùng buổi cố vấn sự nghiệp 1-1 miễn phí.</p>
+                                </details>
+                        </div>
+                </div>
+        </section>
+
+        <!-- FOOTER (Shared Component) -->
+        <footer class="w-full pb-12 bg-primary text-white border-t border-white/10 pt-8">
+                <div class="max-w-container-max mx-auto px-gutter">
+                        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
+                                <div class="space-y-6">
+                                        <div class="flex items-center gap-2 font-display text-headline-md font-bold">
+                                                <span class="material-symbols-outlined text-on-tertiary-container"
+                                                        style="font-size: 32px;">shield</span><span class="">Smart Work Safe</span>
+                                        </div>
+                                        <p class="font-body-md text-white/60 leading-relaxed">Việc làm có thể bất ổn, nhưng sự nghiệp của bạn thì phải luôn trong vòng an toàn.</p>
+                                </div>
+                                <div class="space-y-6">
+                                        <div>
+                                                <h4 class="font-headline-md text-lg uppercase tracking-wider mb-6">NỘI DUNG</h4>
+                                                <ul class="space-y-4">
+                                                        <li class="font-body-md text-white/60 hover:text-white transition-colors">
+                                                                <a href="#vande" class="">Nguy cơ</a>
+                                                        </li>
+                                                        <li class="font-body-md text-white/60 hover:text-white transition-colors">
+                                                                <a href="#giaiphap" class="">Giải pháp</a>
+                                                        </li>
+                                                        <li class="font-body-md text-white/60 hover:text-white transition-colors">
+                                                                <a href="#lotrinh" class="">Quy trình</a>
+                                                        </li>
+                                                </ul>
+                                        </div>
+                                </div>
+                                <div class="space-y-6">
+                                        <div>
+                                                <h4 class="font-headline-md text-lg uppercase tracking-wider mb-6">VỀ CHÚNG TÔI</h4>
+                                                <ul class="space-y-4">
+                                                        <li class="font-body-md text-white/60 hover:text-white transition-colors">
+                                                                <a href="#giangvien" class="">Chuyên gia</a>
+                                                        </li>
+                                                        <li class="font-body-md text-white/60 hover:text-white transition-colors">
+                                                                <a href="#danhgia" class="">Cảm nhận</a>
+                                                        </li>
+                                                        <li class="font-body-md text-white/60 hover:text-white transition-colors">
+                                                                <a href="#faq" class="">Câu hỏi</a>
+                                                        </li>
+                                                </ul>
+                                        </div>
+                                </div>
+                                <div class="space-y-6">
+                                        <div>
+                                                <h4 class="font-headline-md text-lg uppercase tracking-wider mb-6">LIÊN HỆ</h4>
+                                                <ul class="space-y-4 font-body-md text-white/60">
+                                                        <li class="flex items-center gap-2">Hotline: 1900 123 456</li>
+                                                        <li class="flex items-center gap-2">support@smartworksafe.vn</li>
+                                                        <li class="flex items-center gap-2">www.smartworksafe.vn</li>
+                                                </ul>
+                                        </div>
+                                </div>
+                        </div>
+                        <div class="pt-8 border-t border-white/10 text-center">
+                                <p class="font-body-md text-white/40 text-sm">© 2026 Smart Work Safe – Bảo hiểm sự nghiệp, ổn định cuộc sống. All rights reserved.</p>
+                        </div>
+                </div>
+        </footer>
+        <script>
+                // Scroll-triggered entrance animation
+                const observer = new IntersectionObserver((entries) => {
+                        entries.forEach((entry, i) => {
+                                if (entry.isIntersecting) {
+                                        setTimeout(() => entry.target.classList.add('visible'), i * 80);
+                                        observer.unobserve(entry.target);
+                                }
+                        });
+                }, { threshold: 0.1, rootMargin: '0px 0px -60px 0px' });
+
+                document.querySelectorAll('section h2, section h3, .pain-item, .value-card, .glass-panel, .bg-surface.p-6, .bg-surface.p-8').forEach(el => {
+                        el.setAttribute('data-animate', '');
+                        observer.observe(el);
+                });
+        </script>
+</body>
+
+</html>
